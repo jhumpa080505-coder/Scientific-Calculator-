@@ -48,19 +48,12 @@ Calculator/
 ▶️ How to Run
 Install Java (JDK 8 or above)
 Set up JavaFX
-
 Compile the program:
-
 javac Calculator.java
-
 Run the application:
-
 java Calculator
 📸 Screenshots
-
-<img width="358" height="496" alt="Screenshot 2026-04-05 170455" src="https://github.com/user-attachments/assets/95b8a5a9-0287-48b3-a4cd-e7acdb2ce44c" />
-
-
+<img width="358" height="496" alt="Calculator UI" src="https://github.com/user-attachments/assets/95b8a5a9-0287-48b3-a4cd-e7acdb2ce44c" />
 🎯 Learning Outcomes
 
 This project helps in understanding:
@@ -76,4 +69,4 @@ Add history panel
 Convert styling to external CSS file
 👨‍💻 Author
 
- Swatarupa Sarkar
+Swatarupa Sarkar
